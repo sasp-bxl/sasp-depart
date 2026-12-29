@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qui paie ce soin ? Guide de la SASP-BXL</title>
+<style>
+:root{--papier:#fff;--encre:#10302a;--doux:#4d655f;--trait:#c9d6d1;--vert:#007a4d;--vert-pale:#dff3e8;--jaune:#ffd23f;--jaune-pale:#fff4c7;--rose:#c2255c;--rose-pale:#fde4ec;--fond:#eef4f1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papier);color:var(--encre);font:17px/1.55 "Avenir Next","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.l{max-width:860px;margin:0 auto;padding:0 20px}
+header{background:var(--vert);color:#fff;padding:34px 0 30px}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.05;margin:0 0 10px;font-weight:800;letter-spacing:-.02em}
+header p{margin:0 0 20px;max-width:56ch}
+label[for=q]{display:block;font-weight:700;margin-bottom:6px}
+#q{width:100%;font:inherit;font-size:21px;padding:14px 16px;border:0;border-radius:4px;color:var(--encre);background:#fff}
+:focus-visible{outline:4px solid var(--jaune);outline-offset:2px}
+.exemples{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.exemples button{font:inherit;font-size:16px;min-height:44px;padding:6px 14px;background:transparent;color:#fff;border:1.5px solid #fff;border-radius:22px;cursor:pointer}
+.exemples button:hover{background:#fff;color:var(--vert)}
+nav{border-bottom:1px solid var(--trait)}
+nav .l{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:6px;padding-bottom:6px}
+nav a{padding:10px 0;color:var(--encre)}
+a{color:var(--vert)}
+section{padding:34px 0 8px}
+h2{font-size:27px;line-height:1.2;margin:0 0 8px;font-weight:800;letter-spacing:-.01em}
+h3{font-size:19px;margin:24px 0 4px}
+.brouillon{background:var(--jaune);color:var(--encre);padding:12px 0}.brouillon p{margin:0}
+.avis{background:var(--jaune-pale);border-left:8px solid var(--jaune);padding:12px 16px;margin:18px 0}
+#res{padding-top:26px}
+#compte{color:var(--doux);margin:0 0 10px}
+.boite{display:grid;grid-template-columns:172px 1fr;border:1.5px solid var(--trait);margin-bottom:10px;border-radius:3px;overflow:hidden}
+.v{padding:14px;font-weight:800;line-height:1.25}
+.cpas .v{background:var(--vert-pale)}.voir .v{background:var(--jaune)}.non .v{background:var(--rose-pale)}
+.c{padding:12px 16px;min-width:0}
+.c b.n{font-size:19px}.c p{margin:3px 0}.petit{font-size:15px;color:var(--doux)}
+.prix{font-variant-numeric:tabular-nums;font-weight:700}
+ol,ul{padding-left:24px}li{margin:5px 0}
+.def{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--trait)}
+footer{background:var(--fond);margin-top:40px;padding:26px 0 40px;font-size:15px}
+@media(max-width:600px){.boite{grid-template-columns:1fr}.v{padding:8px 16px}}
+@media print{header{background:none;color:#000;padding:0}.exemples,nav,#q,label[for=q]{display:none}.boite{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="brouillon" role="note"><p class="l"><strong>Brouillon en test.</strong> Les réponses peuvent être fausses ou dépassées. Toujours vérifier auprès du CPAS ou du pharmacien.</p></div>
+<header><div class="l">
+<h1>Qui paie ce soin ?</h1>
+<p>Pour une personne sans papiers à Bruxelles, avec l'aide médicale urgente (AMU) et sans revenus. Rien de ce que vous tapez ne quitte cet appareil.</p>
+<label for="q">Médicament, substance, code CNK ou soin</label>
+<input id="q" type="search" autocomplete="off" spellcheck="false">
+<div class="exemples" id="ex"></div>
+</div></header>
+<nav aria-label="Sections"><div class="l"><a href="#avant">Avant un soin</a><a href="#soins">Autres soins</a><a href="#sasp">Ce que la SASP rembourse</a><a href="#sources">Sources</a></div></nav>
+<main class="l">
+<div id="perime"></div>
+<section id="res" hidden><h2>Résultats</h2><p id="compte" role="status"></p><div id="liste"></div></section>
+<section id="avant"><h2>Avant un soin</h2>
+<p>Certaines personnes apprennent après coup que l'AMU ne paie pas. Ces étapes réduisent ce risque. <strong>En urgence, appeler le 112 et se soigner d'abord.</strong></p>
+<ol>
+<li>Demander au CPAS s'il paie ce soin, chez ce prestataire, <strong>avant</strong> le rendez-vous.</li>
+<li>Demander une réponse écrite, surtout pour un examen coûteux ou une série de séances.</li>
+<li>Faire remplir l'attestation d'aide médicale urgente par le médecin si le CPAS la demande.</li>
+<li>Demander à l'hôpital un devis, sans supplément.</li>
+<li>Garder l'ordonnance, les réponses et tous les tickets.</li>
+</ol>
+<h3>Si le CPAS dit non</h3>
+<ul>
+<li>Demander la décision par écrit, avec la raison. Un « non » donné au guichet peut être une erreur : ne pas renoncer au soin sans vérifier.</li>
+<li>Appeler Medimmigrant ou un service social.</li>
+<li>Un recours est possible devant le tribunal du travail, dans les 3 mois après la notification.</li>
+</ul>
+<h3>Si une facture arrive</h3>
+<p>Ne pas la laisser de côté. La présenter au CPAS avec l'attestation : la personne peut encore demander une aide pour la payer.</p>
+</section>
+<section id="soins"><h2>Autres soins</h2><p>Ce que l'État rembourse au CPAS. Le CPAS décide, et les pratiques varient selon la commune.</p><div id="lsoins"></div></section>
+<section id="sasp"><h2>Ce que la SASP rembourse</h2>
+<p>Selon le règlement (REINE) de décembre 2026, encore modifiable. L'aide dépend des fonds disponibles et ne constitue pas un droit automatique. Plafond : __PLAFOND__ € par personne et par an.</p>
+<div class="def"><table><thead><tr><th scope="col">Frais</th><th scope="col">Part de la SASP</th><th scope="col">Conditions</th></tr></thead><tbody id="lsasp"></tbody></table></div></section>
+</main>
+<footer id="sources"><div class="l"><h2>Sources</h2>
+<p>Brouillon de travail, non validé par un CPAS ni par un·e juriste. Ce guide ne donne pas d'avis médical : ne jamais arrêter ou remplacer un traitement à cause d'une question de remboursement, en parler au médecin ou au pharmacien.</p>
+<p>Médicaments : INAMI, fichier de référence du <span id="ed"></span>, pharmacie publique, sans le chapitre VIII.</p><ul id="lsrc"></ul></div></footer>
+<script id="d" type="application/json">__DONNEES__</script>
+<script>
+"use strict";
+const D=JSON.parse(document.getElementById("d").textContent),$=i=>document.getElementById(i);
+const norme=t=>String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/œ/g,"oe").replace(/[^a-z0-9,.]+/g," ").trim();
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const euro=n=>n.toLocaleString("fr-BE",{style:"currency",currency:"EUR"});
+const M=D.medicaments.map(m=>({m,s:D.substances[m[3]]||"",k:norme([m[0],m[1],D.substances[m[3]]||"",m[4]].join(" ")),n:norme(m[0])}));
+const S=D.soins.map(s=>({s,k:norme(s.soin+" "+s.mots_cles)})),L=D.liste_d.map(s=>({s,k:norme(s.produit+" "+s.mots_cles)}));
+function boite(cls,verdict,titre){const b=el("article","boite "+cls);b.append(el("div","v",verdict));const c=el("div","c");c.append(el("b","n",titre));b.append(c);return[b,c]}
+const VS={"oui":["cpas","CPAS, en principe"],"probable":["voir","CPAS, à confirmer"],"sous conditions":["voir","Sous conditions"],"non":["non","Non prévu"]};
+function carteSoin(s){const[a,t]=VS[s.regle_federale],[b,c]=boite(a,t,s.soin);c.append(el("p","",s.detail),el("p","",s.a_faire),el("p","petit",source(s.source)));return b}
+function carteD(s){const non=s.statut_2022.startsWith("non"),[b,c]=boite(non?"non":"voir",non?"Pas sur la liste de 2022":"CPAS, à confirmer",s.produit);
+ c.append(el("p","",s.detail),el("p","",non?"Demander au médecin ou au pharmacien une préparation remboursée.":"Demander une ordonnance et vérifier la liste actuelle auprès du CPAS ou du pharmacien."),el("p","petit","Liste bruxelloise des médicaments D, 2022."));return b}
+function carteMed({m,s}){const cs=m[5],aVoir=cs.every(x=>x==="Cs"||x==="Cx"),mixte=!aVoir&&cs.some(x=>x==="Cs"||x==="Cx");
+ const[b,c]=boite(aVoir||mixte?"voir":"cpas",aVoir||mixte?"À vérifier avec le CPAS":"CPAS, en principe",(m[0]+" "+m[1]).trim());
+ c.append(el("p","",m[2]));const p=el("p","","Prix public : ");p.append(el("span","prix",euro(m[7])));c.append(p);
+ if(aVoir)c.append(el("p","","Catégorie à part : la règle fédérale consultée ne la cite pas. Demander avant d'acheter."));
+ if(m[6].includes("IV")||m[6].includes("IVbis"))c.append(el("p","",m[6].length>1?"Un accord préalable peut être nécessaire, selon l'indication.":"Accord préalable en général nécessaire : en parler au médecin."));
+ if(m[8])c.append(el("p","","Signalé indisponible sur le marché belge."));
+ c.append(el("p","petit",(s?"Substance : "+s+". ":"")+"Catégorie "+cs.join(" ou ")+", chapitre "+m[6].join(" ou ")+", CNK "+m[4]+"."));return b}
+const source=t=>t.replaceAll("spp_is_2026","SPP Intégration sociale, novembre 2026,").replaceAll("liste_d_2022","liste bruxelloise de 2022").replace(/,\s*(;|$)/g,"$1");
+const MAX=40;
+function chercher(){const q=norme($("q").value),r=$("res"),l=$("liste");l.replaceChildren();if(q.length<2){r.hidden=true;return}
+ r.hidden=false;const mots=q.replace(/(\d{4}) (\d{3})$/,"$1$2").split(" ").filter(x=>x.length>1||/\d/.test(x)||x==="d"),tous=k=>mots.every(x=>(" "+k).includes(" "+x));
+ const so=S.filter(x=>tous(x.k)),ld=L.filter(x=>tous(x.k)),me=M.filter(x=>tous(x.k)).sort((a,b)=>(b.n.startsWith(q)-a.n.startsWith(q))||0);
+ so.forEach(x=>l.append(carteSoin(x.s)));ld.forEach(x=>l.append(carteD(x.s)));me.slice(0,MAX).forEach(x=>l.append(carteMed(x)));
+ const n=so.length+ld.length+me.length;
+ if(!n){$("compte").textContent="Rien dans ce guide pour « "+$("q").value.trim()+" ».";const[b,c]=boite("non","Peut-être la SASP","Médicament absent du fichier de l'INAMI ?");
+  const o=el("ol");["Vérifier l'orthographe, ou chercher la substance ou le code CNK de la boîte.","Demander au CPAS ou au pharmacien s'il est sur la liste bruxelloise des médicaments D.","S'il n'y est pas, demander au médecin une justification écrite pour une dérogation du CPAS.","Si le CPAS refuse et qu'il y a une ordonnance, la SASP peut rembourser selon ses règles."].forEach(x=>o.append(el("li","",x)));c.append(o);l.append(b)}
+ else $("compte").textContent=me.length>MAX?n+" résultats, "+(n-me.length+MAX)+" affichés. Ajoutez le dosage pour préciser.":n+(n>1?" résultats":" résultat")}
+let t;$("q").addEventListener("input",()=>{clearTimeout(t);t=setTimeout(chercher,120)});
+["oméprazole","kiné","IRM","vitamine D","pilule","cétirizine"].forEach(x=>{const b=el("button","",x);b.type="button";b.onclick=()=>{$("q").value=x;chercher();$("res").scrollIntoView({block:"start"})};$("ex").append(b)});
+D.soins.forEach(s=>$("lsoins").append(carteSoin(s)));
+D.couverture.forEach(s=>{const r=el("tr");const a=el("th","",s.intitule);a.scope="row";r.append(a,el("td","",s.part_sasp),el("td","",s.conditions+(s.stage_mois?" ; "+s.stage_mois+" mois de cotisation":"")+(s.statut==="clair"?"":" ("+s.statut+")")));$("lsasp").append(r)});
+D.sources.forEach(s=>{const i=el("li"),a=el("a","",s.source);a.href=s.url;a.rel="noopener";i.append(a,", "+s.edition);$("lsrc").append(i)});
+const ed=new Date(D.edition+"T12:00:00"),auj=new Date();$("ed").textContent=ed.toLocaleDateString("fr-BE",{day:"numeric",month:"long",year:"numeric"});
+if(auj.getFullYear()*12+auj.getMonth()>ed.getFullYear()*12+ed.getMonth())$("perime").append(el("p","avis","Les prix datent de "+ed.toLocaleDateString("fr-BE",{month:"long",year:"numeric"})+". L'INAMI publie un nouveau fichier chaque mois : vérifier le prix sur le ticket."));
+</script>
+</body>
+</html>

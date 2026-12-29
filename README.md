@@ -7,6 +7,13 @@ Brouillon de travail, non adopté par l'association. Il traduit le REINE (décem
 | Fichier | Contenu |
 |---|---|
 | `reference/couverture.csv` | Ce que le REINE prévoit de rembourser, avec conditions et points flous |
+| `guide.html` | Le guide en une page : chercher un médicament ou un soin. S'ouvre sans internet |
+| `donnees/medicaments.json` | Médicaments remboursables en pharmacie, tirés du fichier de l'INAMI |
+| `reference/soins-amu.csv`, `reference/liste-d-reperes.csv` | Autres soins et repères de la liste D |
+| `terrain/observations.csv` | Réponses des CPAS, commune par commune, sans données personnelles |
+| `reference/medicaments.md` | Qui paie un médicament : CPAS ou SASP |
+| `reference/sources.csv` | Sources officielles, édition et date de consultation |
+| `reference/ticket-moderateur-2027.csv` | Part du patient fixée par l'INAMI |
 | `reference/regles.json` | Montants et délais, à un seul endroit |
 | `reference/preuves.csv` | Formats de preuve de paiement, à compléter au fil des permanences |
 | `cas/cas.json` | Situations fictives issues des simulations, avec la décision attendue |
@@ -19,10 +26,21 @@ Brouillon de travail, non adopté par l'association. Il traduit le REINE (décem
 ## Tester
 `python3 outils/verifier.py` (Python 3, rien à installer).
 
+## Mettre à jour le guide
+Chaque mois, télécharger le fichier Excel de l'INAMI (lien dans `reference/sources.csv`), puis :
+
+```
+pip install openpyxl
+python3 outils/importer_inami.py liste_specialites_AAAAMMJJ.xlsx
+python3 outils/construire_guide.py
+```
+
+`guide.html` est produit par ces scripts : modifier les tableaux, pas la page.
+
 ## Quand une règle change
 1. L'assemblée générale adopte le changement.
 2. Modifier `regles.json` et `couverture.csv`.
 3. Relancer le test et relire chaque cas dont la décision change.
 
 ## Licence
-Mozilla Public License 2.0 (voir `LICENSE`). Les données de l'INAMI gardent leurs propres conditions.
+Mozilla Public License 2.0 (voir `LICENSE`). Les données de l'INAMI sont réutilisables gratuitement avec mention de la source, sauf images, sons et éléments de tiers.
