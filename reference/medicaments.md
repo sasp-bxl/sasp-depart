@@ -10,7 +10,7 @@ Le fichier de l'INAMI montre ce que l'assurance rembourse. Pour une personne ave
 | Prescrit, catégorie A, B ou C | L'État rembourse au CPAS le prix entier (`spp_is_2026`, p. 61 à 63) | Rien, sauf une éventuelle contribution par boîte |
 | Prescrit, catégorie D, sur la liste bruxelloise | Le CPAS, sur fonds propres (`liste_d_2022`) | Orienter vers le CPAS |
 | Prescrit, catégorie D, hors liste | Personne, sauf dérogation du CPAS | **Rembourser selon le REINE** |
-| Catégories Cs et Cx | À vérifier | Question 14 |
+| Cs (antiallergiques) et Cx (surtout l'acidité de l'estomac : oméprazole, pantoprazole…) | À vérifier | Question 14 |
 | Sans ordonnance | La personne | Seulement les cas prévus par le REINE |
 
 Catégorie D : médicament non remboursé par l'INAMI. Un médicament absent du fichier de l'INAMI est donc à vérifier sur la liste D, pas à refuser.

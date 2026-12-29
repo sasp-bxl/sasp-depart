@@ -19,7 +19,8 @@
 12. **Au-delà du plafond.** Verser tout de suite la part sous le plafond ? (Hypothèse du brouillon : oui.)
 
 13. **Ce que le CPAS paie déjà.** Vitamine D et contraceptifs figuraient sur la liste D bruxelloise de 2022. Faut-il demander d'abord une ordonnance et passer par le CPAS ? Voir `reference/medicaments.md`.
-14. **Antiallergiques et contraceptifs (Cs, Cx).** Le document du SPP IS cite A, B et C sans parler de Cs et Cx. À demander au SPP IS ou à Medimmigrant.
+14. **Antiallergiques (Cs) et médicaments contre l'acidité de l'estomac (Cx).** Le document du SPP IS cite A, B et C sans parler de Cs et Cx. Selon un premier retour de terrain, les antiallergiques ne sont en général pas pris en charge. À demander au SPP IS ou à Medimmigrant : la réponse touche environ 240 conditionnements.
+15. **Différences entre communes.** Noter les réponses des CPAS dans `terrain/observations.csv`, sans nom ni détail personnel.
 
 ## Orientations reçues, pas encore adoptées
 - Dépenses faites pendant le stage d'attente : remboursables une fois le stage terminé.

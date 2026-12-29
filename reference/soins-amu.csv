@@ -1,0 +1,10 @@
+﻿soin,mots_cles,regle_federale,detail,source,a_faire
+Kinésithérapie,kine physiotherapie reeducation,oui,"Remboursée au CPAS au tarif INAMI, avec une prescription médicale.",spp_is_2026 p. 54,"Demander l'accord du CPAS avant la première séance. En cas de refus, demander la décision par écrit."
+"IRM, scanner et autres examens",irm scanner imagerie radio fmri,probable,Règle générale : les codes INAMI commençant par 1 à 6 sont remboursables. L'IRM n'est pas citée expressément dans les pages lues.,spp_is_2026 p. 41-42,"Demander avant l'examen si le CPAS paie, et garder la réponse."
+Consultation chez un médecin conventionné,consultation medecin generaliste specialiste,oui,Honoraires légaux remboursés au CPAS.,spp_is_2026 p. 41-42,Choisir un médecin accepté par le CPAS.
+Suppléments d'honoraires ou de chambre,supplement chambre hopital facture,non,Les suppléments ne sont pas remboursés.,"spp_is_2026 p. 43, 49-50",Demander un devis et refuser les suppléments avant l'admission.
+Extraction dentaire,dent dentiste arracher,non,"Pas de code INAMI selon le document fédéral, donc pas de remboursement.",spp_is_2026 p. 43,Demander au CPAS s'il paie sur fonds propres.
+Prothèse dentaire partielle,dent dentier appareil,sous conditions,"Remboursable à partir de 50 ans, avec des exceptions.",spp_is_2026 p. 54,Demander l'accord du CPAS avec le devis.
+Lunettes,verres monture opticien yeux,sous conditions,"Monture : une seule, pour un enfant de moins de 18 ans, jusqu'à 28,14 €. Verres : selon l'âge et la dioptrie.",spp_is_2026 p. 54-55,Demander l'accord du CPAS avec le devis.
+Contraception,pilule contraceptif sterilet implant,sous conditions,"Intervention spéciale pour les femmes non assurées, quel que soit leur âge, sur certains contraceptifs. La liste bruxelloise de 2022 en acceptait beaucoup d'autres.",spp_is_2026 p. 58 ; liste_d_2022,Vérifier le produit auprès du CPAS ou du pharmacien.
+Préparation magistrale,preparation pharmacien gelules,oui,Remboursable si la facture porte la mention « préparation magistrale ».,spp_is_2026 p. 63,Vérifier la mention sur la facture.
