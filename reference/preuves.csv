@@ -1,0 +1,5 @@
+﻿id,format,statut,a_verifier
+ticket_caisse,Ticket de caisse papier (pharmacie ou magasin médical),accepté,"Date, montant et produit lisibles"
+recu,Reçu ou facture acquittée,accepté,"Date, montant et produit ou soin lisibles"
+paiement_en_ligne,Confirmation de commande ou de paiement en ligne,accepté,"Paiement effectué, pas seulement une commande"
+autre,Autre format,à examiner,Ajouter une ligne ici si le format est accepté
