@@ -1,5 +1,7 @@
 # SASP-BXL : dépôt de départ (brouillon)
 
+**[Ouvrir le guide « Qui paie ce soin ? »](https://sasp-bxl.github.io/sasp-depart/guide.html)** (brouillon en test)
+
 Brouillon de travail, non adopté par l'association. Il traduit le REINE (décembre 2026) et les statuts (Moniteur belge, 16/12/2026) en un tableau consultable et en cas de test fictifs.
 
 **Il aide à lire les règles, il n'en crée pas.** Les aides sont accordées dans la limite des ressources disponibles et ne constituent pas un droit automatique (statuts, art. 6). En cas de doute, les textes adoptés priment.
