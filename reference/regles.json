@@ -1,0 +1,16 @@
+{
+  "source": "REINE décembre 2026, présenté à l'assemblée, encore modifiable",
+  "plafond_annuel_eur": 250,
+  "cotisation_membre_mois_eur": 5,
+  "cotisation_soutien_mois_eur": 15,
+  "reserve_par_personne_an_eur": 250,
+  "stage_medical_mois": 1,
+  "stage_regularisation_mois": 3,
+  "taux_regularisation": 0.3,
+  "vitamine_d_boites_max_an": 2,
+  "stage_vacances_eur": 15,
+  "depenses_pendant_stage_acceptees": true,
+  "orientations_non_adoptees": [
+    "depenses_pendant_stage_acceptees"
+  ]
+}

@@ -1,0 +1,21 @@
+[
+ {"nom": "Fatou, médicament à 22 €", "qualite": "membre", "mois_cotises": 4, "soin": "medicament_prescrit", "amu": "non_couvert", "montant": 22, "attendu": "REMBOURSER", "attendu_eur": 22},
+ {"nom": "Mohamed, nouvelle personne", "qualite": "interesse", "attendu": "INSCRIRE", "attendu_eur": 0},
+ {"nom": "Karim, deux mois de retard", "qualite": "membre", "mois_cotises": 6, "cotisation_en_ordre": false, "soin": "medicament_prescrit", "amu": "non_couvert", "montant": 75, "attendu": "SUSPENDRE", "attendu_eur": 0, "raison_contient": "retard"},
+ {"nom": "Claire, soutien", "qualite": "soutien", "attendu": "REFUSER", "attendu_eur": 0, "raison_contient": "soutiens"},
+ {"nom": "AMU encore en attente", "qualite": "membre", "mois_cotises": 2, "soin": "consultation", "amu": "en_attente", "montant": 30, "attendu": "EXAMINER", "attendu_eur": 0, "raison_contient": "conseil et comité"},
+ {"nom": "AMU jamais demandée", "qualite": "membre", "mois_cotises": 2, "soin": "consultation", "montant": 30, "attendu": "ACCOMPAGNER", "attendu_eur": 0},
+ {"nom": "Reçu perdu", "qualite": "membre", "mois_cotises": 5, "soin": "contraceptif", "amu": "non_couvert", "preuve": null, "montant": 18, "attendu": "COMPLETER", "attendu_eur": 0},
+ {"nom": "Prestataire non conventionné", "qualite": "membre", "mois_cotises": 5, "soin": "consultation", "amu": "non_couvert", "conventionne": false, "montant": 60, "attendu": "REFUSER", "attendu_eur": 0, "raison_contient": "conventionné"},
+ {"nom": "Troisième boîte de vitamine D", "qualite": "membre", "mois_cotises": 11, "soin": "vitamine_d", "amu": "non_couvert", "boites_deja": 2, "montant": 12, "attendu": "REFUSER", "attendu_eur": 0, "raison_contient": "boîtes"},
+ {"nom": "Régularisation, 2e mois", "qualite": "membre", "mois_cotises": 2, "soin": "regularisation", "montant": 200, "attendu": "ATTENDRE", "attendu_eur": 0, "raison_contient": "3 mois"},
+ {"nom": "Régularisation, 3e mois", "qualite": "membre", "mois_cotises": 3, "soin": "regularisation", "montant": 200, "attendu": "REMBOURSER", "attendu_eur": 60},
+ {"nom": "Plafond presque atteint", "qualite": "membre", "mois_cotises": 10, "soin": "medicament_prescrit", "amu": "non_couvert", "deja_rembourse": 240, "montant": 30, "attendu": "PLAFOND", "attendu_eur": 10, "raison_contient": "20 €"},
+ {"nom": "Stage de vacances", "qualite": "membre", "mois_cotises": 4, "soin": "stage_vacances", "montant": 15, "attendu": "TRANCHER", "attendu_eur": 0, "raison_contient": "Questions 7 et 8"},
+ {"nom": "Dépense pendant le stage, 1 mois payé", "qualite": "membre", "mois_cotises": 1, "soin": "medicament_prescrit", "amu": "non_couvert", "montant": 25, "depense_pendant_stage": true, "attendu": "REMBOURSER", "attendu_eur": 25},
+ {"nom": "Même dépense, stage pas fini", "qualite": "membre", "mois_cotises": 0, "soin": "medicament_prescrit", "amu": "non_couvert", "montant": 25, "depense_pendant_stage": true, "attendu": "ATTENDRE", "attendu_eur": 0},
+ {"nom": "AMU refusée", "qualite": "membre", "mois_cotises": 1, "soin": "medicament_prescrit", "amu": "refusee", "montant": 25, "attendu": "EXAMINER", "attendu_eur": 0, "raison_contient": "conseil et comité"},
+ {"nom": "Achat payé en ligne", "qualite": "membre", "mois_cotises": 1, "soin": "medicament_prescrit", "amu": "non_couvert", "montant": 25, "preuve": "paiement_en_ligne", "attendu": "REMBOURSER", "attendu_eur": 25},
+ {"nom": "Preuve d'un format inconnu", "qualite": "membre", "mois_cotises": 1, "soin": "medicament_prescrit", "amu": "non_couvert", "montant": 25, "preuve": "autre", "attendu": "EXAMINER", "attendu_eur": 0, "raison_contient": "format"},
+ {"nom": "Enfant, parent au plafond", "qualite": "a_charge", "mois_cotises": 8, "soin": "medicament_prescrit", "amu": "non_couvert", "deja_rembourse": 0, "deja_rembourse_parent": 250, "montant": 20, "attendu": "REMBOURSER", "attendu_eur": 20}
+]
