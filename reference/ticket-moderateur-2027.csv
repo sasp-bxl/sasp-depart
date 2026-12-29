@@ -1,0 +1,7 @@
+﻿categorie,minimum_preferentiel_eur,minimum_ordinaire_eur,maximum_preferentiel_eur,maximum_ordinaire_eur,source
+A,1.00,2.00,,,inami_montants
+B,1.00,2.00,8.70,13.20,inami_montants
+B grand modèle,1.00,2.00,10.80,16.40,inami_montants
+C,1.00,2.00,10.80,16.40,inami_montants
+Cs,1.00,2.00,sans maximum,sans maximum,inami_montants
+Cx,1.00,2.00,sans maximum,sans maximum,inami_montants

@@ -18,6 +18,9 @@
 11. **Soins peu définis.** « Soins spécifiques » de grossesse, ordonnance pour les contraceptifs, base des 30 % de régularisation.
 12. **Au-delà du plafond.** Verser tout de suite la part sous le plafond ? (Hypothèse du brouillon : oui.)
 
+13. **Ce que le CPAS paie déjà.** Vitamine D et contraceptifs figuraient sur la liste D bruxelloise de 2022. Faut-il demander d'abord une ordonnance et passer par le CPAS ? Voir `reference/medicaments.md`.
+14. **Antiallergiques et contraceptifs (Cs, Cx).** Le document du SPP IS cite A, B et C sans parler de Cs et Cx. À demander au SPP IS ou à Medimmigrant.
+
 ## Orientations reçues, pas encore adoptées
 - Dépenses faites pendant le stage d'attente : remboursables une fois le stage terminé.
 - Personne sans AMU : l'accompagner d'abord dans la demande.

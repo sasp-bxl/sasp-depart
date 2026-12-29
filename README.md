@@ -7,6 +7,9 @@ Brouillon de travail, non adopté par l'association. Il traduit le REINE (décem
 | Fichier | Contenu |
 |---|---|
 | `reference/couverture.csv` | Ce que le REINE prévoit de rembourser, avec conditions et points flous |
+| `reference/medicaments.md` | Qui paie un médicament : CPAS ou SASP |
+| `reference/sources.csv` | Sources officielles, édition et date de consultation |
+| `reference/ticket-moderateur-2027.csv` | Part du patient fixée par l'INAMI |
 | `reference/regles.json` | Montants et délais, à un seul endroit |
 | `reference/preuves.csv` | Formats de preuve de paiement, à compléter au fil des permanences |
 | `cas/cas.json` | Situations fictives issues des simulations, avec la décision attendue |
@@ -25,4 +28,4 @@ Brouillon de travail, non adopté par l'association. Il traduit le REINE (décem
 3. Relancer le test et relire chaque cas dont la décision change.
 
 ## Licence
-Mozilla Public License 2.0 (voir `LICENSE`). Les données de l'INAMI gardent leurs propres conditions.
+Mozilla Public License 2.0 (voir `LICENSE`). Les données de l'INAMI sont réutilisables gratuitement avec mention de la source, sauf images, sons et éléments de tiers.
