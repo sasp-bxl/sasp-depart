@@ -11,7 +11,7 @@
 ## À décider avant les premiers remboursements
 5. **Mandat pour les cas particuliers.** Qui décide, et jusqu'à quel montant ? Sans mandat exprès de l'AG, les comités ne décident pas (REINE).
 6. **AMU refusée ou en attente.** Orientation : examen par le conseil et le comité, adhésion probable. Reste à dire si les frais sont remboursés pendant ce temps.
-7. **Personnes à charge.** Leurs frais comptent-ils dans le plafond du parent ?
+7. **Personnes à charge.** Orientation : chacune a son propre plafond. Mais les statuts (art. 8) ne remboursent que les membres effectif·ves : faut-il inscrire les enfants comme membres, ou modifier les statuts ? À voir avec un·e juriste.
 8. **Stages de vacances.** Compatibles avec l'art. 5 des statuts ?
 9. **Délai** pour présenter une preuve de paiement.
 10. **Conservation des preuves.** Un ticket de pharmacie peut révéler un état de santé. Que garder pour la comptabilité, où, combien de temps ? À demander à un·e comptable.
@@ -23,4 +23,6 @@
 - Personne sans AMU : l'accompagner d'abord dans la demande.
 - Preuves acceptées : tickets et reçus de pharmacie ou de magasin médical, preuves de paiement en ligne. Liste ouverte.
 - Plafond : 250 €, peut-être 300 € selon les dons de fin d'année.
+- Personnes à charge : un plafond propre à chacune. Elles comptent dans le nombre de personnes couvertes, donc dans la réserve.
+- Fonds de réserve : mis de côté, retrait par procédure exceptionnelle. Il ne compte pas dans le fonds disponible pour admettre des personnes.
 - Cotisations inchangées : 5 € et 15 € par mois.

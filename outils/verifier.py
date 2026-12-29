@@ -16,7 +16,7 @@ def decider(c):
     """Renvoie (décision, montant à verser, raison)."""
     if c["qualite"] == "soutien":
         return "REFUSER", 0, "les soutiens ne sont jamais remboursés"
-    if c["qualite"] != "membre":
+    if c["qualite"] not in ("membre", "a_charge"):
         return "INSCRIRE", 0, "admission à valider par l'AG"
     soin = COUVERTURE.get(c["soin"])
     if soin is None:

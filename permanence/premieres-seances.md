@@ -20,7 +20,7 @@ Ajouter une personne à l'accueil et une autre pour les demandes d'AMU, plus lon
 Une séance tenue moins d'un mois après les premières inscriptions ne peut donc rembourser personne. Ce calcul suppose que le stage commence au premier versement.
 
 ## Combien de personnes admettre ?
-Selon le REINE : fonds disponible ÷ réserve par personne.
+Selon le REINE : fonds disponible ÷ réserve par personne. Compter les personnes à charge ; ne pas compter le fonds de réserve.
 
 | Fonds | Réserve de 250 € | Réserve de 300 € |
 |---|---|---|

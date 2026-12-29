@@ -11,8 +11,9 @@ Brouillon à discuter et à faire relire par un·e juriste. Le REINE est approuv
 | Stage d'attente | Sort des dépenses faites pendant le stage | « Une dépense faite pendant le stage d'attente, après le premier versement, peut être présentée une fois le stage terminé. » |
 | Preuves | Formats non précisés | « Sont acceptés les tickets de caisse et reçus de pharmacie ou de magasin médical, et les preuves de paiement en ligne. La liste est complétée selon les besoins. » |
 | Réserve | 250 € par personne, soit 25 000 € pour 100 personnes | Option A : garder la règle et admettre par vagues. Option B : « L'assemblée générale fixe chaque année la réserve minimale par personne. » |
+| Fonds de réserve | Le REINE n'en dit rien | « Un fonds de réserve distinct couvre les imprévus. Il n'est utilisé qu'après [procédure à définir]. Il ne compte pas dans la réserve minimale par personne. » |
 | Plafond | Montant répété dans le texte | « Le plafond annuel est fixé par l'assemblée générale. Pour 2027 : 250 €. » |
-| Personnes à charge | Les statuts ne remboursent que les membres effectif·ves | À trancher avec un·e juriste : frais présentés par le parent, dans son propre plafond ? |
+| Personnes à charge | Les statuts ne remboursent que les membres effectif·ves | « Chaque personne à charge dispose de son propre plafond annuel et compte dans la réserve minimale. » À faire vérifier : compatible avec l'art. 8 des statuts ? |
 | Stages de vacances | Hors des frais cités à l'art. 5 des statuts ? | À trancher avec un·e juriste, ou financer à part |
 | Identité | « MASP », « mutuelle », ancienne adresse e-mail | Remplacer par « SASP-BXL », « caisse solidaire » et l'adresse actuelle |
 | Mandats | 6 mois, avec une AG tous les 4 mois | « Le mandat court jusqu'à la deuxième assemblée générale ordinaire qui suit la désignation. » |

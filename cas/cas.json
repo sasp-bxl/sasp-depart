@@ -16,5 +16,6 @@
  {"nom": "Même dépense, stage pas fini", "qualite": "membre", "mois_cotises": 0, "soin": "medicament_prescrit", "amu": "non_couvert", "montant": 25, "depense_pendant_stage": true, "attendu": "ATTENDRE", "attendu_eur": 0},
  {"nom": "AMU refusée", "qualite": "membre", "mois_cotises": 1, "soin": "medicament_prescrit", "amu": "refusee", "montant": 25, "attendu": "EXAMINER", "attendu_eur": 0, "raison_contient": "conseil et comité"},
  {"nom": "Achat payé en ligne", "qualite": "membre", "mois_cotises": 1, "soin": "medicament_prescrit", "amu": "non_couvert", "montant": 25, "preuve": "paiement_en_ligne", "attendu": "REMBOURSER", "attendu_eur": 25},
- {"nom": "Preuve d'un format inconnu", "qualite": "membre", "mois_cotises": 1, "soin": "medicament_prescrit", "amu": "non_couvert", "montant": 25, "preuve": "autre", "attendu": "EXAMINER", "attendu_eur": 0, "raison_contient": "format"}
+ {"nom": "Preuve d'un format inconnu", "qualite": "membre", "mois_cotises": 1, "soin": "medicament_prescrit", "amu": "non_couvert", "montant": 25, "preuve": "autre", "attendu": "EXAMINER", "attendu_eur": 0, "raison_contient": "format"},
+ {"nom": "Enfant, parent au plafond", "qualite": "a_charge", "mois_cotises": 8, "soin": "medicament_prescrit", "amu": "non_couvert", "deja_rembourse": 0, "deja_rembourse_parent": 250, "montant": 20, "attendu": "REMBOURSER", "attendu_eur": 20}
 ]
