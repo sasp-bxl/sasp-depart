@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: EUPL-1.2
 """Réduit le fichier Excel mensuel de l'INAMI aux conditionnements vendus en pharmacie.
 
 Usage : python3 outils/importer_inami.py liste_specialites_AAAAMMJJ.xlsx

@@ -48,4 +48,4 @@ python3 outils/construire_guide.py
 3. Relancer le test et relire chaque cas dont la décision change.
 
 ## Licence
-Mozilla Public License 2.0 (voir `LICENSE`). Les données de l'INAMI sont réutilisables gratuitement avec mention de la source, sauf images, sons et éléments de tiers. La liste D n'est pas couverte par cette licence : voir `donnees/LISEZMOI.md`.
+Copyright © 2026 SASP-BXL et contributeur·ices. Code, textes et tableaux sous licence publique de l'Union européenne, EUPL v. 1.2 (texte complet dans `LICENSE`). Les versions publiées avant le 30 décembre 2026 l'étaient sous MPL 2.0. Les données de l'INAMI sont réutilisables gratuitement avec mention de la source, sauf images, sons et éléments de tiers. La liste D n'est pas couverte par cette licence : voir `donnees/LISEZMOI.md`.

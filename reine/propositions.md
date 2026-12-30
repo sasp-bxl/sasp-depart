@@ -1,5 +1,7 @@
 # Propositions pour corriger le REINE
 
+> Une version plus complète est en discussion au conseil d'administration depuis le 30 décembre 2026. Ce tableau sera remplacé une fois le texte arrêté.
+
 Brouillon à discuter et à faire relire par un·e juriste. Le REINE est approuvé et modifié par l'assemblée générale : au moins la moitié des membres, majorité simple des membres effectif·ves (statuts, art. 16 et 34).
 
 | Sujet | Problème | Formulation proposée |
