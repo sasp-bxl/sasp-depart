@@ -18,9 +18,11 @@
 11. **Soins peu définis.** « Soins spécifiques » de grossesse, ordonnance pour les contraceptifs, base des 30 % de régularisation.
 12. **Au-delà du plafond.** Verser tout de suite la part sous le plafond ? (Hypothèse du brouillon : oui.)
 
-13. **Ce que le CPAS paie déjà.** Vitamine D et contraceptifs figuraient sur la liste D bruxelloise de 2022. Faut-il demander d'abord une ordonnance et passer par le CPAS ? Voir `reference/medicaments.md`.
+13. **Ce que le CPAS paie déjà.** Vitamine D et beaucoup de contraceptifs figurent sur la liste D bruxelloise du 1er décembre 2026. Faut-il demander d'abord une ordonnance et passer par le CPAS ? Voir `reference/medicaments.md`.
 14. **Antiallergiques (Cs) et médicaments contre l'acidité de l'estomac (Cx).** Le document du SPP IS cite A, B et C sans parler de Cs et Cx. Selon un premier retour de terrain, les antiallergiques ne sont en général pas pris en charge. À demander au SPP IS ou à Medimmigrant : la réponse touche environ 240 conditionnements.
 15. **Différences entre communes.** Noter les réponses des CPAS dans `terrain/observations.csv`, sans nom ni détail personnel.
+16. **Cadre général et liste D.** Le cadre de mars 2025 cite des produits absents de la liste (préservatifs, shampoings anti-poux). Sont-ils pris en charge ? Question posée à Brulocalis, réponse attendue en janvier, comme pour Cs et Cx.
+17. **Endométriose.** Le diénogest seul n'est ni sur la liste D ni dans le fichier de l'INAMI : la SASP risque d'en payer le prix entier. Fixer la part remboursée.
 
 ## Orientations reçues, pas encore adoptées
 - Dépenses faites pendant le stage d'attente : remboursables une fois le stage terminé.
