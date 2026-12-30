@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: EUPL-1.2
 """Importe la liste D des CPAS bruxellois (feuille « Actif » du fichier Excel de Brulocalis).
 
 Usage : python3 outils/importer_liste_d.py CPAS-Liste-D-AAAAMMJJ.xlsx

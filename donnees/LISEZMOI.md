@@ -11,4 +11,4 @@ Fin décembre 2026, Brulocalis a autorisé la SASP-BXL à :
 2. la remplacer à chaque mise à jour ;
 3. garder un lien vers son site.
 
-La licence MPL 2.0 du dépôt **ne couvre pas** `liste-d.json` ni sa copie dans `guide.html`. Pour réutiliser la liste dans un autre projet, demander l'accord de Brulocalis : med@brulocalis.brussels.
+La licence EUPL 1.2 du dépôt **ne couvre pas** `liste-d.json` ni sa copie dans `guide.html`. Pour réutiliser la liste dans un autre projet, demander l'accord de Brulocalis : med@brulocalis.brussels.

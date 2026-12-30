@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: EUPL-1.2
 """Produit guide.html, une page unique qui fonctionne sans internet, à partir des tableaux du dépôt."""
 import csv, json
 from pathlib import Path

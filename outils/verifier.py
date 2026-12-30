@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: EUPL-1.2
 """Compare les cas fictifs aux règles du REINE. Aide à la lecture, pas une décision."""
 import csv, json, sys
 from pathlib import Path
