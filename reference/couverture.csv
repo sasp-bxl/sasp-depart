@@ -1,9 +1,9 @@
 ﻿id,intitule,part_sasp,stage_mois,amu_d_abord,conditions,statut,point_flou,source_sasp,source_inami_ou_spp_is,verifie_le
-medicament_prescrit,Médicaments prescrits non remboursés par l'AMU,Montant non remboursé,1,oui,Ordonnance ; preuve de paiement,clair,,"REINE déc. 2026, « Qu'est-ce qui est remboursé ? »",spp_is_2026 p. 61-63 ; liste_d_2022 ; inami_fichier,2026-12-29
+medicament_prescrit,Médicaments prescrits non remboursés par l'AMU,Montant non remboursé,1,oui,Ordonnance ; preuve de paiement,clair,,"REINE déc. 2026, « Qu'est-ce qui est remboursé ? »",spp_is_2026 p. 61-63 ; liste_d ; inami_fichier,2026-12-30
 consultation,Consultation : part non remboursée par l'AMU,Part non remboursée,1,oui,Professionnel·le conventionné·e ; preuve de paiement,clair,,"REINE déc. 2026, « Qu'est-ce qui est remboursé ? »",,
-vitamine_d,Vitamine D sans ordonnance,Prix de la boîte,1,oui,Boîte de 3 mois ; 2 par an au maximum,clair,Question 13,"REINE déc. 2026, « Qu'est-ce qui est remboursé ? »",liste_d_2022,2026-12-29
+vitamine_d,Vitamine D sans ordonnance,Prix de la boîte,1,oui,Boîte de 3 mois ; 2 par an au maximum,clair,Question 13,"REINE déc. 2026, « Qu'est-ce qui est remboursé ? »",liste_d,2026-12-30
 grossesse,Soins spécifiques pour les personnes enceintes,Non précisé,1,oui,Preuve de paiement,à préciser,Question 11,"REINE déc. 2026, « Qu'est-ce qui est remboursé ? »",,
-contraceptif,Contraceptifs,Non précisé,1,oui,Preuve de paiement,à préciser,Questions 11 et 13,"REINE déc. 2026, « Qu'est-ce qui est remboursé ? »",spp_is_2026 p. 58 ; liste_d_2022,2026-12-29
-endometriose,Médicaments contre l'endométriose,Non précisé,1,oui,Preuve de paiement,à préciser,Ordonnance non mentionnée,"REINE déc. 2026, « Qu'est-ce qui est remboursé ? »",,
+contraceptif,Contraceptifs,Non précisé,1,oui,Preuve de paiement,à préciser,Questions 11 et 13,"REINE déc. 2026, « Qu'est-ce qui est remboursé ? »",spp_is_2026 p. 58 ; liste_d,2026-12-30
+endometriose,Médicaments contre l'endométriose,Non précisé,1,oui,Preuve de paiement,à préciser,Ordonnance non mentionnée,"REINE déc. 2026, « Qu'est-ce qui est remboursé ? »",liste_d ; inami_fichier,2026-12-30
 stage_vacances,Stage de vacances d'un enfant,15 € par enfant et par stage,,non,Preuve de paiement,à trancher,Questions 7 et 8 ; stage d'attente non précisé,"REINE déc. 2026, « Qu'est-ce qui est remboursé ? »",,
 regularisation,Frais de régularisation,30 % des frais,3,non,Preuve de paiement,à préciser,Question 11,"REINE déc. 2026, « Qu'est-ce qui est remboursé ? »",,

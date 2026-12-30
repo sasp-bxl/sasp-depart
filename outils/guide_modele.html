@@ -92,10 +92,11 @@ const euro=n=>n.toLocaleString("fr-BE",{style:"currency",currency:"EUR"});
 const M=D.medicaments.map(m=>({m,s:D.substances[m[3]]||"",k:norme([m[0],m[1],D.substances[m[3]]||"",m[4]].join(" ")),n:norme(m[0])}));
 const S=D.soins.map(s=>({s,k:norme(s.soin+" "+s.mots_cles)})),L=D.liste_d.map(s=>({s,k:norme(s.produit+" "+s.mots_cles)}));
 function boite(cls,verdict,titre){const b=el("article","boite "+cls);b.append(el("div","v",verdict));const c=el("div","c");c.append(el("b","n",titre));b.append(c);return[b,c]}
+const LISTE_D=D.sources.find(x=>x.id==="liste_d").url;
 const VS={"oui":["cpas","CPAS, en principe"],"probable":["voir","CPAS, à confirmer"],"sous conditions":["voir","Sous conditions"],"non":["non","Non prévu"]};
 function carteSoin(s){const[a,t]=VS[s.regle_federale],[b,c]=boite(a,t,s.soin);c.append(el("p","",s.detail),el("p","",s.a_faire),el("p","petit",source(s.source)));return b}
-function carteD(s){const non=s.statut_2022.startsWith("non"),[b,c]=boite(non?"non":"voir",non?"Pas sur la liste de 2022":"CPAS, à confirmer",s.produit);
- c.append(el("p","",s.detail),el("p","",non?"Demander au médecin ou au pharmacien une préparation remboursée.":"Demander une ordonnance et vérifier la liste actuelle auprès du CPAS ou du pharmacien."),el("p","petit","Liste bruxelloise des médicaments D, 2022."));return b}
+function carteD(s){const st=s.statut,k=st.startsWith("accept")?["cpas","CPAS, sur ordonnance"]:/^(non|absent)/.test(st)?["non","Pas sur la liste D"]:["voir","Selon le produit"],[b,c]=boite(k[0],k[1],s.produit);
+ c.append(el("p","",s.detail),el("p","",s.a_faire));const p=el("p","petit","Fédération des CPAS bruxellois, "),a=el("a","","liste du 1er décembre 2026");a.href=LISTE_D;a.rel="noopener";p.append(a,".");c.append(p);return b}
 function carteMed({m,s}){const cs=m[5],aVoir=cs.every(x=>x==="Cs"||x==="Cx"),mixte=!aVoir&&cs.some(x=>x==="Cs"||x==="Cx");
  const[b,c]=boite(aVoir||mixte?"voir":"cpas",aVoir||mixte?"À vérifier avec le CPAS":"CPAS, en principe",(m[0]+" "+m[1]).trim());
  c.append(el("p","",m[2]));const p=el("p","","Prix public : ");p.append(el("span","prix",euro(m[7])));c.append(p);
@@ -103,7 +104,7 @@ function carteMed({m,s}){const cs=m[5],aVoir=cs.every(x=>x==="Cs"||x==="Cx"),mix
  if(m[6].includes("IV")||m[6].includes("IVbis"))c.append(el("p","",m[6].length>1?"Un accord préalable peut être nécessaire, selon l'indication.":"Accord préalable en général nécessaire : en parler au médecin."));
  if(m[8])c.append(el("p","","Signalé indisponible sur le marché belge."));
  c.append(el("p","petit",(s?"Substance : "+s+". ":"")+"Catégorie "+cs.join(" ou ")+", chapitre "+m[6].join(" ou ")+", CNK "+m[4]+"."));return b}
-const source=t=>t.replaceAll("spp_is_2026","SPP Intégration sociale, novembre 2026,").replaceAll("liste_d_2022","liste bruxelloise de 2022").replace(/,\s*(;|$)/g,"$1");
+const source=t=>t.replaceAll("spp_is_2026","SPP Intégration sociale, novembre 2026,").replaceAll("liste_d","liste D bruxelloise, décembre 2026").replace(/,\s*(;|$)/g,"$1");
 const MAX=40;
 function chercher(){const q=norme($("q").value),r=$("res"),l=$("liste");l.replaceChildren();if(q.length<2){r.hidden=true;return}
  r.hidden=false;const mots=q.replace(/(\d{4}) (\d{3})$/,"$1$2").split(" ").filter(x=>x.length>1||/\d/.test(x)||x==="d"),tous=k=>mots.every(x=>(" "+k).includes(" "+x));
@@ -111,10 +112,10 @@ function chercher(){const q=norme($("q").value),r=$("res"),l=$("liste");l.replac
  so.forEach(x=>l.append(carteSoin(x.s)));ld.forEach(x=>l.append(carteD(x.s)));me.slice(0,MAX).forEach(x=>l.append(carteMed(x)));
  const n=so.length+ld.length+me.length;
  if(!n){$("compte").textContent="Rien dans ce guide pour « "+$("q").value.trim()+" ».";const[b,c]=boite("non","Peut-être la SASP","Médicament absent du fichier de l'INAMI ?");
-  const o=el("ol");["Vérifier l'orthographe, ou chercher la substance ou le code CNK de la boîte.","Demander au CPAS ou au pharmacien s'il est sur la liste bruxelloise des médicaments D.","S'il n'y est pas, demander au médecin une justification écrite pour une dérogation du CPAS.","Si le CPAS refuse et qu'il y a une ordonnance, la SASP peut rembourser selon ses règles."].forEach(x=>o.append(el("li","",x)));c.append(o);l.append(b)}
+  const o=el("ol");["Vérifier l'orthographe, ou chercher la substance ou le code CNK de la boîte.","Chercher le produit dans la liste D sur brulocalis.brussels (rubrique CPAS), ou demander au pharmacien.","S'il n'y est pas, demander au médecin une justification écrite pour une dérogation du CPAS.","Si le CPAS refuse et qu'il y a une ordonnance, la SASP peut rembourser selon ses règles."].forEach(x=>o.append(el("li","",x)));c.append(o);l.append(b)}
  else $("compte").textContent=me.length>MAX?n+" résultats, "+(n-me.length+MAX)+" affichés. Ajoutez le dosage pour préciser.":n+(n>1?" résultats":" résultat")}
 let t;$("q").addEventListener("input",()=>{clearTimeout(t);t=setTimeout(chercher,120)});
-["oméprazole","kiné","IRM","vitamine D","pilule","cétirizine"].forEach(x=>{const b=el("button","",x);b.type="button";b.onclick=()=>{$("q").value=x;chercher();$("res").scrollIntoView({block:"start"})};$("ex").append(b)});
+["oméprazole","kiné","IRM","vitamine D","pilule","allergie"].forEach(x=>{const b=el("button","",x);b.type="button";b.onclick=()=>{$("q").value=x;chercher();$("res").scrollIntoView({block:"start"})};$("ex").append(b)});
 D.soins.forEach(s=>$("lsoins").append(carteSoin(s)));
 D.couverture.forEach(s=>{const r=el("tr");const a=el("th","",s.intitule);a.scope="row";r.append(a,el("td","",s.part_sasp),el("td","",s.conditions+(s.stage_mois?" ; "+s.stage_mois+" mois de cotisation":"")+(s.statut==="clair"?"":" ("+s.statut+")")));$("lsasp").append(r)});
 D.sources.forEach(s=>{const i=el("li"),a=el("a","",s.source);a.href=s.url;a.rel="noopener";i.append(a,", "+s.edition);$("lsrc").append(i)});

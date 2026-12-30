@@ -8,7 +8,7 @@ Le fichier de l'INAMI montre ce que l'assurance rembourse. Pour une personne ave
 | Situation, avec AMU et sans revenus | Qui paie en principe | Rôle de la SASP |
 |---|---|---|
 | Prescrit, catégorie A, B ou C | L'État rembourse au CPAS le prix entier (`spp_is_2026`, p. 61 à 63) | Rien, sauf une éventuelle contribution par boîte |
-| Prescrit, catégorie D, sur la liste bruxelloise | Le CPAS, sur fonds propres (`liste_d_2022`) | Orienter vers le CPAS |
+| Prescrit, catégorie D, sur la liste bruxelloise | Le CPAS, sur fonds propres (`liste_d`) | Orienter vers le CPAS |
 | Prescrit, catégorie D, hors liste | Personne, sauf dérogation du CPAS | **Rembourser selon le REINE** |
 | Cs (antiallergiques) et Cx (surtout l'acidité de l'estomac : oméprazole, pantoprazole…) | À vérifier | Question 14 |
 | Sans ordonnance | La personne | Seulement les cas prévus par le REINE |
@@ -38,6 +38,8 @@ Une personne ne doit pas attendre un traitement urgent à cause de ces vérifica
 Le chapitre VIII (médicaments liés à un biomarqueur) est laissé de côté.
 
 ## Limites
-- La liste D consultée date de 2022. Trouver l'édition en vigueur avant de s'en servir.
+- La liste D du 1er décembre 2026 compte 651 lignes. Elle n'est pas copiée ici, faute d'accord de Brulocalis : la consulter sur son site.
+- Le cadre général (mars 2025) cite des produits absents de la liste. Seuls les produits de la liste sont pris en charge.
+- La liste pour les hôpitaux, sur le même site, contient des lignes de 2012 et une ligne de test. Ne pas s'y fier.
 - La contribution par boîte vient d'un seul CPAS (0,50 € à Saint-Gilles). Les autres peuvent faire autrement.
 - Les montants de `ticket-moderateur-2027.csv` concernent les personnes assurées.

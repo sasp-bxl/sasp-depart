@@ -1,7 +1,12 @@
-﻿produit,mots_cles,statut_2022,detail,source
-Vitamine D,vitamine d cure d-cure fultium cholecalciferol,acceptée,"D-CURE (gouttes, ampoules, gélules) et quelques autres produits.",liste_d_2022
-Contraceptifs hormonaux,pilule contraceptif contraception cerazette mirena marvelon norlevo ellaone implanon,acceptés,"Presque tous, sans limite d'âge, y compris la contraception d'urgence. Exception : Diane.",liste_d_2022
-Fer,fer ferricure losferron tardyferon tardyferron ferograd,accepté,Toutes les spécialités de fer enregistrées.,liste_d_2022
-Paracétamol,paracetamol dafalgan perdolan douleur fievre,selon la boîte,"Comprimés ou sachets de 500 mg et 1 g, jusqu'à 32 par boîte. Pas les comprimés Dafalgan et Perdolan.",liste_d_2022
-Ibuprofène en sirop,ibuprofene nurofen sirop enfant,selon la marque,Le générique. Les marques seulement si le générique manque.,liste_d_2022
-Acide folique,acide folique folavit grossesse,non accepté,Remplacé par une préparation magistrale remboursée.,liste_d_2022
+﻿produit,mots_cles,statut,detail,a_faire,source
+Vitamine D,vitamine d cure d-cure fultivit cholecalciferol,acceptée,"D-CURE (gouttes, ampoules, gélules) et Fultivit D3 3200.",Demander une ordonnance et vérifier que la boîte est sur la liste.,liste_d
+Contraceptifs hormonaux,pilule contraceptif contraception cerazette mirena marvelon norlevo ellaone implanon sterilet implant,acceptés,"Beaucoup de marques, sans limite d'âge, y compris la contraception d'urgence. Diane n'est pas acceptée.",Demander une ordonnance et vérifier que la boîte est sur la liste.,liste_d
+Fer,fer ferricure losferron tardyferon tardyferron ferograd,accepté,"Plusieurs marques, dont Losferron et Ferograd.",Demander une ordonnance et vérifier que la boîte est sur la liste.,liste_d
+Paracétamol,paracetamol dafalgan perdolan douleur fievre,selon la boîte,Surtout des génériques de 500 mg et 1 g en petites boîtes. Pas les comprimés Dafalgan ni Perdolan.,Demander au pharmacien une boîte de la liste.,liste_d
+Ibuprofène en sirop,ibuprofene nurofen sirop enfant,selon la marque,Ibuprofen EG en sirop. Algidrin si le générique manque.,Demander au pharmacien la marque de la liste.,liste_d
+Nausées de la grossesse,grossesse nausee vomissement navalit enceinte,accepté,"Navalit, boîte de 24.",Demander une ordonnance.,liste_d
+Gale,gale permethrine zalvor,accepté,"Crème de perméthrine à 5 % préparée par le pharmacien, 100 g. Pas Zalvor.",Demander au médecin de prescrire la préparation.,liste_d
+Acide folique,acide folique folavit grossesse enceinte,non accepté,La préparation magistrale est remboursée à la place.,Demander au médecin de prescrire la préparation.,liste_d
+Acidité de l'estomac,estomac acidite brulure reflux gaviscon riopan maalox,selon la marque,"Riopan en sachets et Gaviscon Baby. L'oméprazole et les médicaments proches dépendent de l'INAMI, pas de cette liste.",Demander au CPAS s'il paie la catégorie Cx.,liste_d
+Allergies,allergie antihistaminique rhume des foins cetirizine loratadine,absents,"Les antihistaminiques simples ne sont pas sur cette liste. Certains sont dans le fichier de l'INAMI, en catégorie Cs.",Demander au CPAS s'il paie la catégorie Cs.,liste_d
+Endométriose (diénogest seul),endometriose dienogest visanne,absent,Absent de cette liste et du fichier de l'INAMI de décembre 2026.,"Demander une dérogation au CPAS avec une justification du médecin. En cas de refus, voir les règles de la SASP.",liste_d
