@@ -38,7 +38,7 @@ Une personne ne doit pas attendre un traitement urgent à cause de ces vérifica
 Le chapitre VIII (médicaments liés à un biomarqueur) est laissé de côté.
 
 ## Limites
-- La liste D du 1er décembre 2026 compte 651 lignes. Elle n'est pas copiée ici, faute d'accord de Brulocalis : la consulter sur son site.
+- La liste D (1er décembre 2026) est reproduite avec l'accord de Brulocalis : voir `donnees/LISEZMOI.md`. Un nouveau conditionnement n'est pris en charge qu'une fois inscrit sur la liste.
 - Le cadre général (mars 2025) cite des produits absents de la liste. Seuls les produits de la liste sont pris en charge.
 - La liste pour les hôpitaux, sur le même site, contient des lignes de 2012 et une ligne de test. Ne pas s'y fier.
 - La contribution par boîte vient d'un seul CPAS (0,50 € à Saint-Gilles). Les autres peuvent faire autrement.
